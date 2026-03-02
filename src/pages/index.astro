@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import { CoverSlide } from '../components/pitch-deck/cover-slide'
+import { ProblemSlide } from '../components/pitch-deck/problem-slide'
+import { WhoWeAreSlide } from '../components/pitch-deck/who-we-are-slide'
+import { WhatMakesUsDifferentSlide } from '../components/pitch-deck/what-makes-us-different-slide'
+import { WorkSlide } from '../components/pitch-deck/work-slide'
+import { PackagesSlide } from '../components/pitch-deck/packages-slide'
+import { TestimonialsSlide } from '../components/pitch-deck/testimonials-slide'
+import { CtaSlide } from '../components/pitch-deck/cta-slide'
+---
+<BaseLayout>
+  <main class="bg-background text-foreground">
+    <CoverSlide client:load />
+    <ProblemSlide client:load />
+    <WhoWeAreSlide client:load />
+    <WhatMakesUsDifferentSlide client:load />
+    <WorkSlide client:load />
+    <PackagesSlide client:load />
+    <TestimonialsSlide client:load />
+    <CtaSlide client:load />
+  </main>
+</BaseLayout>
