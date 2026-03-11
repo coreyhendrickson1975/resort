@@ -81,7 +81,7 @@ export function WorkSlideVideo() {
           viewport={{ once: true }}
           className="text-xs tracking-[0.4em] uppercase text-muted-foreground mb-8"
         >
-          Sample Work
+          Sample Work &mdash; The Woodstock Inn &amp; Resort
         </motion.p>
 
         <motion.div
@@ -240,7 +240,7 @@ export function HotelVermontSlideVideo() {
           viewport={{ once: true }}
           className="text-xs tracking-[0.4em] uppercase text-muted-foreground mb-8"
         >
-          Sample Work
+          Sample Work &mdash; Hotel Vermont
         </motion.p>
 
         <motion.div
@@ -336,7 +336,7 @@ export function KennebunkportSlideVideo() {
           viewport={{ once: true }}
           className="text-xs tracking-[0.4em] uppercase text-muted-foreground mb-8"
         >
-          Sample Work
+          Sample Work &mdash; Kennebunkport, Maine
         </motion.p>
 
         <motion.div
