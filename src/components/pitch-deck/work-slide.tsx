@@ -167,7 +167,7 @@ export function HotelVermontSlide() {
   const backgroundY = useTransform(scrollYProgress, [0, 1], ["0%", "8%"])
 
   return (
-    <section ref={ref} className="relative w-full flex items-center overflow-hidden">
+    <section ref={ref} className="relative w-full min-h-screen md:aspect-video md:min-h-0 flex items-center overflow-hidden">
       <motion.div
         style={{ y: backgroundY }}
         className="absolute -top-32 left-0 right-0 bottom-0"
@@ -265,7 +265,7 @@ export function KennebunkportSlide() {
   const backgroundY = useTransform(scrollYProgress, [0, 1], ["0%", "8%"])
 
   return (
-    <section ref={ref} className="relative w-full flex items-center overflow-hidden">
+    <section ref={ref} className="relative w-full min-h-screen md:aspect-video md:min-h-0 flex items-center overflow-hidden">
       <motion.div
         style={{ y: backgroundY }}
         className="absolute -top-32 left-0 right-0 bottom-0"
